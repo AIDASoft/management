@@ -24,7 +24,7 @@ jobs:
         image: ["el9", "ubuntu2204", "ubuntu2404", "ubuntu2604"]
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v7
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
       - name: build
         run: |
           echo $PWD
@@ -50,7 +50,7 @@ jobs:
   coverity:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v7
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
       - name: download
         run: |
           cd coverity
