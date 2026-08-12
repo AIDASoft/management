@@ -21,7 +21,7 @@ jobs:
   build:
     strategy:
       matrix:
-        image: ["el9", "ubuntu2204", "ubuntu2404"]
+        image: ["el9", "ubuntu2204", "ubuntu2404", "ubuntu2604"]
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
